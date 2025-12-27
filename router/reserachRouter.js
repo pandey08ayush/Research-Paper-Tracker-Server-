@@ -6,7 +6,7 @@ const router = express.Router();
 router.post("/add",addPaper);
 router.get("/",getPapers);
 router.get("/:id",getPaperById);
-router.delete("/:id",updatePaper);
-router.put("/:id",deletePaper) 
+router.put("/:id",updatePaper);
+router.delete("/:id",deletePaper) 
 
 export default router

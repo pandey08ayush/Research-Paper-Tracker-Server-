@@ -305,7 +305,7 @@ export const getPapers = async (req, res) => {
 
 export const getPaperById = async (req, res) => {
   try {
-    const paper = await ResearchPaper.findById(req.params.id);
+    const paper = await Reserach.findById(req.params.id);
 
     if (!paper) {
       return res.status(404).json({
@@ -331,7 +331,7 @@ export const getPaperById = async (req, res) => {
 
 export const updatePaper = async (req, res) => {
   try {
-    const paper = await ResearchPaper.findByIdAndUpdate(
+    const paper = await Reserach.findByIdAndUpdate(
       req.params.id,
       req.body,
       {
@@ -365,7 +365,7 @@ export const updatePaper = async (req, res) => {
 
 export const deletePaper = async (req, res) => {
   try {
-    const paper = await ResearchPaper.findByIdAndDelete(req.params.id);
+    const paper = await Reserach.findByIdAndDelete(req.params.id);
 
     if (!paper) {
       return res.status(404).json({
